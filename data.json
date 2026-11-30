@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-11-30T03:58:14.808357+00:00",
+  "updated_at": "2026-11-30T15:56:53.568249+00:00",
   "statistics": {
-    "total_members": 138,
-    "active_members": 138,
+    "total_members": 144,
+    "active_members": 144,
     "new_members": null,
     "club_matches": 4
   },
@@ -17,12 +17,20 @@
         "rating": 2651
       },
       {
+        "username": "phantomrevenant",
+        "rating": 2602
+      },
+      {
+        "username": "paulcooper1234",
+        "rating": 2472
+      },
+      {
         "username": "nehan_a",
         "rating": 2456
       },
       {
         "username": "abubakrsaydakhmedov",
-        "rating": 2417
+        "rating": 2428
       },
       {
         "username": "arnav880",
@@ -42,21 +50,17 @@
       },
       {
         "username": "olevrra",
-        "rating": 2192
-      },
-      {
-        "username": "myleicester",
-        "rating": 2025
-      },
-      {
-        "username": "saydakh23",
-        "rating": 1998
+        "rating": 2207
       }
     ],
     "bullet": [
       {
         "username": "nehan_a",
         "rating": 2903
+      },
+      {
+        "username": "phantomrevenant",
+        "rating": 2582
       },
       {
         "username": "weshallwin",
@@ -71,28 +75,24 @@
         "rating": 2401
       },
       {
-        "username": "abubakrsaydakhmedov",
-        "rating": 2400
+        "username": "impremove",
+        "rating": 2358
       },
       {
-        "username": "myleicester",
-        "rating": 2317
+        "username": "abubakrsaydakhmedov",
+        "rating": 2329
       },
       {
         "username": "arnav880",
         "rating": 2292
       },
       {
-        "username": "impremove",
-        "rating": 2261
+        "username": "paulcooper1234",
+        "rating": 2280
       },
       {
-        "username": "olevrra",
-        "rating": 2230
-      },
-      {
-        "username": "daronk1",
-        "rating": 2062
+        "username": "myleicester",
+        "rating": 2271
       }
     ],
     "rapid": [
@@ -109,32 +109,32 @@
         "rating": 2313
       },
       {
-        "username": "abubakrsaydakhmedov",
-        "rating": 2300
+        "username": "flick404",
+        "rating": 2301
       },
       {
-        "username": "flick404",
-        "rating": 2294
+        "username": "abubakrsaydakhmedov",
+        "rating": 2300
       },
       {
         "username": "super-ivo-97",
         "rating": 2215
       },
       {
+        "username": "phantomrevenant",
+        "rating": 2129
+      },
+      {
         "username": "saydakh23",
         "rating": 2053
       },
       {
+        "username": "myleicester",
+        "rating": 2019
+      },
+      {
         "username": "impremove",
         "rating": 2017
-      },
-      {
-        "username": "arnav880",
-        "rating": 2014
-      },
-      {
-        "username": "myleicester",
-        "rating": 2011
       }
     ]
   },
