@@ -3,7 +3,7 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-01T04:51:17.222869+00:00",
+  "updated_at": "2026-12-01T16:47:23.673126+00:00",
   "statistics": {
     "total_members": 145,
     "active_members": 145,
@@ -34,15 +34,15 @@
       },
       {
         "username": "arnav880",
-        "rating": 2333
+        "rating": 2321
       },
       {
         "username": "super-ivo-97",
-        "rating": 2313
+        "rating": 2303
       },
       {
         "username": "impremove",
-        "rating": 2272
+        "rating": 2281
       },
       {
         "username": "puma_cs",
@@ -50,7 +50,7 @@
       },
       {
         "username": "olevrra",
-        "rating": 2222
+        "rating": 2221
       }
     ],
     "bullet": [
@@ -63,12 +63,12 @@
         "rating": 2582
       },
       {
-        "username": "weshallwin",
-        "rating": 2462
+        "username": "impremove",
+        "rating": 2490
       },
       {
-        "username": "impremove",
-        "rating": 2455
+        "username": "weshallwin",
+        "rating": 2462
       },
       {
         "username": "puma_cs",
@@ -80,7 +80,7 @@
       },
       {
         "username": "abubakrsaydakhmedov",
-        "rating": 2327
+        "rating": 2323
       },
       {
         "username": "arnav880",
@@ -88,11 +88,11 @@
       },
       {
         "username": "paulcooper1234",
-        "rating": 2280
+        "rating": 2282
       },
       {
         "username": "myleicester",
-        "rating": 2271
+        "rating": 2280
       }
     ],
     "rapid": [
@@ -121,12 +121,12 @@
         "rating": 2215
       },
       {
-        "username": "phantomrevenant",
-        "rating": 2129
+        "username": "taiwaneseturtlerepublic",
+        "rating": 2133
       },
       {
-        "username": "taiwaneseturtlerepublic",
-        "rating": 2101
+        "username": "phantomrevenant",
+        "rating": 2129
       },
       {
         "username": "saydakh23",
@@ -134,7 +134,7 @@
       },
       {
         "username": "myleicester",
-        "rating": 2019
+        "rating": 2046
       }
     ]
   },
