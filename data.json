@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-11-30T15:56:53.568249+00:00",
+  "updated_at": "2026-12-01T04:51:17.222869+00:00",
   "statistics": {
-    "total_members": 144,
-    "active_members": 144,
+    "total_members": 145,
+    "active_members": 145,
     "new_members": null,
     "club_matches": 4
   },
@@ -18,7 +18,7 @@
       },
       {
         "username": "phantomrevenant",
-        "rating": 2602
+        "rating": 2603
       },
       {
         "username": "paulcooper1234",
@@ -50,7 +50,7 @@
       },
       {
         "username": "olevrra",
-        "rating": 2207
+        "rating": 2222
       }
     ],
     "bullet": [
@@ -67,20 +67,20 @@
         "rating": 2462
       },
       {
-        "username": "super-ivo-97",
-        "rating": 2401
+        "username": "impremove",
+        "rating": 2455
       },
       {
         "username": "puma_cs",
         "rating": 2401
       },
       {
-        "username": "impremove",
-        "rating": 2358
+        "username": "super-ivo-97",
+        "rating": 2401
       },
       {
         "username": "abubakrsaydakhmedov",
-        "rating": 2329
+        "rating": 2327
       },
       {
         "username": "arnav880",
@@ -114,7 +114,7 @@
       },
       {
         "username": "abubakrsaydakhmedov",
-        "rating": 2300
+        "rating": 2296
       },
       {
         "username": "super-ivo-97",
@@ -125,16 +125,16 @@
         "rating": 2129
       },
       {
+        "username": "taiwaneseturtlerepublic",
+        "rating": 2101
+      },
+      {
         "username": "saydakh23",
         "rating": 2053
       },
       {
         "username": "myleicester",
         "rating": 2019
-      },
-      {
-        "username": "impremove",
-        "rating": 2017
       }
     ]
   },
