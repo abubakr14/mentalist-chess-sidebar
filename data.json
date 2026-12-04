@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-03T16:55:59.112028+00:00",
+  "updated_at": "2026-12-04T04:09:54.961896+00:00",
   "statistics": {
-    "total_members": 147,
-    "active_members": 147,
+    "total_members": 148,
+    "active_members": 148,
     "new_members": null,
     "club_matches": 4
   },
@@ -18,27 +18,27 @@
       },
       {
         "username": "phantomrevenant",
-        "rating": 2603
+        "rating": 2593
       },
       {
         "username": "paulcooper1234",
         "rating": 2472
       },
       {
+        "username": "abubakrsaydakhmedov",
+        "rating": 2461
+      },
+      {
         "username": "nehan_a",
         "rating": 2456
       },
       {
-        "username": "abubakrsaydakhmedov",
-        "rating": 2437
+        "username": "super-ivo-97",
+        "rating": 2331
       },
       {
         "username": "arnav880",
-        "rating": 2331
-      },
-      {
-        "username": "super-ivo-97",
-        "rating": 2331
+        "rating": 2322
       },
       {
         "username": "impremove",
@@ -50,7 +50,7 @@
       },
       {
         "username": "olevrra",
-        "rating": 2229
+        "rating": 2220
       }
     ],
     "bullet": [
@@ -64,15 +64,15 @@
       },
       {
         "username": "weshallwin",
-        "rating": 2536
+        "rating": 2552
+      },
+      {
+        "username": "super-ivo-97",
+        "rating": 2440
       },
       {
         "username": "abubakrsaydakhmedov",
         "rating": 2438
-      },
-      {
-        "username": "super-ivo-97",
-        "rating": 2405
       },
       {
         "username": "impremove",
@@ -102,7 +102,7 @@
       },
       {
         "username": "abubakrsaydakhmedov",
-        "rating": 2353
+        "rating": 2358
       },
       {
         "username": "nehan_a",
@@ -114,19 +114,19 @@
       },
       {
         "username": "flick404",
-        "rating": 2309
+        "rating": 2301
       },
       {
         "username": "super-ivo-97",
         "rating": 2215
       },
       {
-        "username": "taiwaneseturtlerepublic",
-        "rating": 2171
-      },
-      {
         "username": "phantomrevenant",
         "rating": 2129
+      },
+      {
+        "username": "taiwaneseturtlerepublic",
+        "rating": 2125
       },
       {
         "username": "saydakh23",
