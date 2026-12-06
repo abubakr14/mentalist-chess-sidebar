@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-06T03:50:25.628549+00:00",
+  "updated_at": "2026-12-06T15:38:37.237922+00:00",
   "statistics": {
-    "total_members": 148,
-    "active_members": 148,
+    "total_members": 149,
+    "active_members": 149,
     "new_members": null,
     "club_matches": 4
   },
@@ -34,7 +34,7 @@
       },
       {
         "username": "super-ivo-97",
-        "rating": 2348
+        "rating": 2352
       },
       {
         "username": "arnav880",
@@ -45,18 +45,18 @@
         "rating": 2285
       },
       {
-        "username": "puma_cs",
-        "rating": 2230
+        "username": "olevrra",
+        "rating": 2253
       },
       {
-        "username": "olevrra",
-        "rating": 2217
+        "username": "puma_cs",
+        "rating": 2230
       }
     ],
     "bullet": [
       {
         "username": "nehan_a",
-        "rating": 2894
+        "rating": 2919
       },
       {
         "username": "phantomrevenant",
@@ -68,7 +68,7 @@
       },
       {
         "username": "impremove",
-        "rating": 2502
+        "rating": 2461
       },
       {
         "username": "abubakrsaydakhmedov",
@@ -84,7 +84,7 @@
       },
       {
         "username": "paulcooper1234",
-        "rating": 2317
+        "rating": 2344
       },
       {
         "username": "arnav880",
@@ -92,7 +92,7 @@
       },
       {
         "username": "olevrra",
-        "rating": 2234
+        "rating": 2255
       }
     ],
     "rapid": [
@@ -114,7 +114,7 @@
       },
       {
         "username": "flick404",
-        "rating": 2301
+        "rating": 2283
       },
       {
         "username": "super-ivo-97",
@@ -122,7 +122,7 @@
       },
       {
         "username": "taiwaneseturtlerepublic",
-        "rating": 2178
+        "rating": 2146
       },
       {
         "username": "phantomrevenant",
@@ -134,7 +134,7 @@
       },
       {
         "username": "mittens_blitz",
-        "rating": 2040
+        "rating": 2032
       }
     ]
   },
