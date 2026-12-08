@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-07T15:57:52.073590+00:00",
+  "updated_at": "2026-12-08T03:54:40.137166+00:00",
   "statistics": {
-    "total_members": 150,
-    "active_members": 150,
+    "total_members": 151,
+    "active_members": 151,
     "new_members": null,
     "club_matches": 4
   },
@@ -33,12 +33,12 @@
         "rating": 2441
       },
       {
-        "username": "arnav880",
-        "rating": 2360
+        "username": "super-ivo-97",
+        "rating": 2366
       },
       {
-        "username": "super-ivo-97",
-        "rating": 2352
+        "username": "arnav880",
+        "rating": 2349
       },
       {
         "username": "impremove",
@@ -46,7 +46,7 @@
       },
       {
         "username": "olevrra",
-        "rating": 2237
+        "rating": 2253
       },
       {
         "username": "puma_cs",
@@ -56,11 +56,11 @@
     "bullet": [
       {
         "username": "nehan_a",
-        "rating": 2704
+        "rating": 2679
       },
       {
         "username": "weshallwin",
-        "rating": 2621
+        "rating": 2648
       },
       {
         "username": "phantomrevenant",
@@ -68,7 +68,7 @@
       },
       {
         "username": "impremove",
-        "rating": 2502
+        "rating": 2491
       },
       {
         "username": "abubakrsaydakhmedov",
@@ -83,16 +83,16 @@
         "rating": 2401
       },
       {
+        "username": "daronk1",
+        "rating": 2321
+      },
+      {
         "username": "paulcooper1234",
-        "rating": 2314
+        "rating": 2297
       },
       {
         "username": "arnav880",
         "rating": 2286
-      },
-      {
-        "username": "olevrra",
-        "rating": 2255
       }
     ],
     "rapid": [
@@ -114,7 +114,7 @@
       },
       {
         "username": "flick404",
-        "rating": 2290
+        "rating": 2291
       },
       {
         "username": "super-ivo-97",
@@ -122,7 +122,7 @@
       },
       {
         "username": "taiwaneseturtlerepublic",
-        "rating": 2147
+        "rating": 2132
       },
       {
         "username": "phantomrevenant",
