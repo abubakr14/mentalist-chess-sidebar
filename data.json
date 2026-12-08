@@ -3,7 +3,7 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-08T03:54:40.137166+00:00",
+  "updated_at": "2026-12-08T15:57:03.287875+00:00",
   "statistics": {
     "total_members": 151,
     "active_members": 151,
@@ -15,10 +15,6 @@
       {
         "username": "weshallwin",
         "rating": 2651
-      },
-      {
-        "username": "phantomrevenant",
-        "rating": 2593
       },
       {
         "username": "abubakrsaydakhmedov",
@@ -38,37 +34,37 @@
       },
       {
         "username": "arnav880",
-        "rating": 2349
+        "rating": 2365
       },
       {
         "username": "impremove",
-        "rating": 2306
+        "rating": 2297
       },
       {
         "username": "olevrra",
-        "rating": 2253
+        "rating": 2275
       },
       {
         "username": "puma_cs",
         "rating": 2230
+      },
+      {
+        "username": "mittens_blitz",
+        "rating": 2049
       }
     ],
     "bullet": [
       {
         "username": "nehan_a",
-        "rating": 2679
+        "rating": 2773
       },
       {
         "username": "weshallwin",
         "rating": 2648
       },
       {
-        "username": "phantomrevenant",
-        "rating": 2588
-      },
-      {
         "username": "impremove",
-        "rating": 2491
+        "rating": 2518
       },
       {
         "username": "abubakrsaydakhmedov",
@@ -93,6 +89,10 @@
       {
         "username": "arnav880",
         "rating": 2286
+      },
+      {
+        "username": "olevrra",
+        "rating": 2255
       }
     ],
     "rapid": [
@@ -114,7 +114,7 @@
       },
       {
         "username": "flick404",
-        "rating": 2291
+        "rating": 2301
       },
       {
         "username": "super-ivo-97",
@@ -125,16 +125,16 @@
         "rating": 2132
       },
       {
-        "username": "phantomrevenant",
-        "rating": 2129
-      },
-      {
         "username": "saydakh23",
         "rating": 2053
       },
       {
         "username": "mittens_blitz",
         "rating": 2032
+      },
+      {
+        "username": "arnav880",
+        "rating": 2014
       }
     ]
   },
