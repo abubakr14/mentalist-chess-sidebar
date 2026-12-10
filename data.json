@@ -3,7 +3,7 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-09T16:36:38.647294+00:00",
+  "updated_at": "2026-12-10T04:38:46.966190+00:00",
   "statistics": {
     "total_members": 154,
     "active_members": 154,
@@ -18,7 +18,7 @@
       },
       {
         "username": "phantomrevenant",
-        "rating": 2582
+        "rating": 2555
       },
       {
         "username": "abubakrsaydakhmedov",
@@ -37,12 +37,12 @@
         "rating": 2358
       },
       {
-        "username": "olevrra",
-        "rating": 2314
-      },
-      {
         "username": "impremove",
         "rating": 2303
+      },
+      {
+        "username": "olevrra",
+        "rating": 2263
       },
       {
         "username": "puma_cs",
@@ -63,12 +63,8 @@
         "rating": 2637
       },
       {
-        "username": "impremove",
-        "rating": 2611
-      },
-      {
         "username": "phantomrevenant",
-        "rating": 2595
+        "rating": 2599
       },
       {
         "username": "abubakrsaydakhmedov",
@@ -83,6 +79,10 @@
         "rating": 2401
       },
       {
+        "username": "impremove",
+        "rating": 2385
+      },
+      {
         "username": "paulcooper1234",
         "rating": 2297
       },
@@ -92,7 +92,7 @@
       },
       {
         "username": "olevrra",
-        "rating": 2204
+        "rating": 2176
       }
     ],
     "rapid": [
@@ -117,12 +117,12 @@
         "rating": 2301
       },
       {
-        "username": "taiwaneseturtlerepublic",
-        "rating": 2132
-      },
-      {
         "username": "phantomrevenant",
         "rating": 2129
+      },
+      {
+        "username": "taiwaneseturtlerepublic",
+        "rating": 2111
       },
       {
         "username": "saydakh23",
