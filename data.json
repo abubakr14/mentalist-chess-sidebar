@@ -3,7 +3,7 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-11T04:31:12.943849+00:00",
+  "updated_at": "2026-12-11T16:27:03.240558+00:00",
   "statistics": {
     "total_members": 158,
     "active_members": 158,
@@ -41,11 +41,11 @@
         "rating": 2351
       },
       {
-        "username": "impremove",
-        "rating": 2303
+        "username": "olevrra",
+        "rating": 2326
       },
       {
-        "username": "olevrra",
+        "username": "impremove",
         "rating": 2303
       },
       {
@@ -56,7 +56,7 @@
     "bullet": [
       {
         "username": "nehan_a",
-        "rating": 2809
+        "rating": 2772
       },
       {
         "username": "weshallwin",
@@ -114,7 +114,7 @@
       },
       {
         "username": "flick404",
-        "rating": 2295
+        "rating": 2278
       },
       {
         "username": "super-ivo-97",
