@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-14T04:43:23.208730+00:00",
+  "updated_at": "2026-12-14T16:28:28.408202+00:00",
   "statistics": {
-    "total_members": 164,
-    "active_members": 162,
+    "total_members": 169,
+    "active_members": 167,
     "new_members": null,
     "club_matches": 4
   },
@@ -29,8 +29,8 @@
         "rating": 2472
       },
       {
-        "username": "nehan_a",
-        "rating": 2445
+        "username": "anonymous6481",
+        "rating": 2453
       },
       {
         "username": "super-ivo-97",
@@ -42,21 +42,21 @@
       },
       {
         "username": "olevrra",
-        "rating": 2356
+        "rating": 2355
+      },
+      {
+        "username": "puma_cs",
+        "rating": 2306
       },
       {
         "username": "impremove",
         "rating": 2303
-      },
-      {
-        "username": "puma_cs",
-        "rating": 2231
       }
     ],
     "bullet": [
       {
-        "username": "nehan_a",
-        "rating": 2848
+        "username": "anonymous6481",
+        "rating": 2777
       },
       {
         "username": "phantomrevenant",
@@ -84,15 +84,15 @@
       },
       {
         "username": "daronk1",
-        "rating": 2360
+        "rating": 2356
+      },
+      {
+        "username": "olevrra",
+        "rating": 2346
       },
       {
         "username": "paulcooper1234",
         "rating": 2303
-      },
-      {
-        "username": "olevrra",
-        "rating": 2301
       }
     ],
     "rapid": [
@@ -105,7 +105,7 @@
         "rating": 2358
       },
       {
-        "username": "nehan_a",
+        "username": "anonymous6481",
         "rating": 2352
       },
       {
@@ -114,7 +114,7 @@
       },
       {
         "username": "flick404",
-        "rating": 2283
+        "rating": 2260
       },
       {
         "username": "super-ivo-97",
@@ -122,7 +122,7 @@
       },
       {
         "username": "taiwaneseturtlerepublic",
-        "rating": 2145
+        "rating": 2163
       },
       {
         "username": "phantomrevenant",
