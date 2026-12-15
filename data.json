@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-14T16:28:28.408202+00:00",
+  "updated_at": "2026-12-15T04:27:25.785155+00:00",
   "statistics": {
-    "total_members": 169,
-    "active_members": 167,
+    "total_members": 183,
+    "active_members": 181,
     "new_members": null,
     "club_matches": 4
   },
@@ -18,7 +18,7 @@
       },
       {
         "username": "phantomrevenant",
-        "rating": 2561
+        "rating": 2562
       },
       {
         "username": "abubakrsaydakhmedov",
@@ -37,16 +37,16 @@
         "rating": 2366
       },
       {
+        "username": "olevrra",
+        "rating": 2364
+      },
+      {
         "username": "arnav880",
         "rating": 2356
       },
       {
-        "username": "olevrra",
-        "rating": 2355
-      },
-      {
         "username": "puma_cs",
-        "rating": 2306
+        "rating": 2352
       },
       {
         "username": "impremove",
@@ -56,7 +56,7 @@
     "bullet": [
       {
         "username": "anonymous6481",
-        "rating": 2777
+        "rating": 2822
       },
       {
         "username": "phantomrevenant",
@@ -68,7 +68,11 @@
       },
       {
         "username": "weshallwin",
-        "rating": 2423
+        "rating": 2410
+      },
+      {
+        "username": "daronk1",
+        "rating": 2410
       },
       {
         "username": "impremove",
@@ -79,16 +83,12 @@
         "rating": 2401
       },
       {
-        "username": "abubakrsaydakhmedov",
-        "rating": 2372
-      },
-      {
-        "username": "daronk1",
-        "rating": 2356
-      },
-      {
         "username": "olevrra",
-        "rating": 2346
+        "rating": 2358
+      },
+      {
+        "username": "abubakrsaydakhmedov",
+        "rating": 2314
       },
       {
         "username": "paulcooper1234",
@@ -122,7 +122,7 @@
       },
       {
         "username": "taiwaneseturtlerepublic",
-        "rating": 2163
+        "rating": 2133
       },
       {
         "username": "phantomrevenant",
