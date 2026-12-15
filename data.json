@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-15T04:27:25.785155+00:00",
+  "updated_at": "2026-12-15T16:31:17.953872+00:00",
   "statistics": {
-    "total_members": 183,
-    "active_members": 181,
+    "total_members": 187,
+    "active_members": 185,
     "new_members": null,
     "club_matches": 4
   },
@@ -37,16 +37,16 @@
         "rating": 2366
       },
       {
+        "username": "arnav880",
+        "rating": 2364
+      },
+      {
         "username": "olevrra",
         "rating": 2364
       },
       {
-        "username": "arnav880",
-        "rating": 2356
-      },
-      {
         "username": "puma_cs",
-        "rating": 2352
+        "rating": 2346
       },
       {
         "username": "impremove",
@@ -56,7 +56,7 @@
     "bullet": [
       {
         "username": "anonymous6481",
-        "rating": 2822
+        "rating": 2758
       },
       {
         "username": "phantomrevenant",
@@ -68,23 +68,23 @@
       },
       {
         "username": "weshallwin",
-        "rating": 2410
+        "rating": 2412
       },
       {
         "username": "daronk1",
         "rating": 2410
       },
       {
-        "username": "impremove",
-        "rating": 2407
-      },
-      {
         "username": "puma_cs",
         "rating": 2401
       },
       {
+        "username": "impremove",
+        "rating": 2363
+      },
+      {
         "username": "olevrra",
-        "rating": 2358
+        "rating": 2344
       },
       {
         "username": "abubakrsaydakhmedov",
@@ -114,7 +114,7 @@
       },
       {
         "username": "flick404",
-        "rating": 2260
+        "rating": 2265
       },
       {
         "username": "super-ivo-97",
