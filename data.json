@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-16T03:33:50.883250+00:00",
+  "updated_at": "2026-12-16T15:35:24.482675+00:00",
   "statistics": {
-    "total_members": 202,
-    "active_members": 199,
+    "total_members": 206,
+    "active_members": 203,
     "new_members": null,
     "club_matches": 4
   },
@@ -14,7 +14,7 @@
     "blitz": [
       {
         "username": "weshallwin",
-        "rating": 2598
+        "rating": 2606
       },
       {
         "username": "phantomrevenant",
@@ -22,7 +22,7 @@
       },
       {
         "username": "abubakrsaydakhmedov",
-        "rating": 2506
+        "rating": 2521
       },
       {
         "username": "paulcooper1234",
@@ -42,11 +42,11 @@
       },
       {
         "username": "arnav880",
-        "rating": 2364
+        "rating": 2356
       },
       {
         "username": "olevrra",
-        "rating": 2364
+        "rating": 2353
       },
       {
         "username": "impremove",
@@ -56,19 +56,15 @@
     "bullet": [
       {
         "username": "anonymous6481",
-        "rating": 2698
+        "rating": 2690
       },
       {
         "username": "weshallwin",
-        "rating": 2642
+        "rating": 2633
       },
       {
         "username": "phantomrevenant",
         "rating": 2551
-      },
-      {
-        "username": "abubakrsaydakhmedov",
-        "rating": 2419
       },
       {
         "username": "super-ivo-97",
@@ -77,6 +73,10 @@
       {
         "username": "korean-tempo",
         "rating": 2410
+      },
+      {
+        "username": "abubakrsaydakhmedov",
+        "rating": 2401
       },
       {
         "username": "puma_cs",
@@ -88,11 +88,11 @@
       },
       {
         "username": "impremove",
-        "rating": 2363
+        "rating": 2359
       },
       {
         "username": "paulcooper1234",
-        "rating": 2303
+        "rating": 2307
       }
     ],
     "rapid": [
@@ -114,7 +114,7 @@
       },
       {
         "username": "flick404",
-        "rating": 2290
+        "rating": 2272
       },
       {
         "username": "super-ivo-97",
@@ -141,7 +141,7 @@
   "titled_players": [
     {
       "username": "weshallwin",
-      "rating": 2642
+      "rating": 2633
     }
   ],
   "activity_chart": [],
