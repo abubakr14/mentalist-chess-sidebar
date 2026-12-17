@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-17T03:33:48.904216+00:00",
+  "updated_at": "2026-12-17T15:35:33.417505+00:00",
   "statistics": {
-    "total_members": 226,
-    "active_members": 223,
+    "total_members": 232,
+    "active_members": 228,
     "new_members": null,
     "club_matches": 4
   },
@@ -29,10 +29,6 @@
         "rating": 2472
       },
       {
-        "username": "anonymous6481",
-        "rating": 2453
-      },
-      {
         "username": "puma_cs",
         "rating": 2452
       },
@@ -42,22 +38,22 @@
       },
       {
         "username": "arnav880",
-        "rating": 2356
+        "rating": 2364
       },
       {
         "username": "olevrra",
-        "rating": 2353
+        "rating": 2335
       },
       {
         "username": "impremove",
-        "rating": 2303
+        "rating": 2320
+      },
+      {
+        "username": "saydakh23",
+        "rating": 1998
       }
     ],
     "bullet": [
-      {
-        "username": "anonymous6481",
-        "rating": 2690
-      },
       {
         "username": "weshallwin",
         "rating": 2635
@@ -67,12 +63,8 @@
         "rating": 2551
       },
       {
-        "username": "olevrra",
-        "rating": 2420
-      },
-      {
         "username": "korean-tempo",
-        "rating": 2410
+        "rating": 2421
       },
       {
         "username": "abubakrsaydakhmedov",
@@ -83,8 +75,12 @@
         "rating": 2401
       },
       {
+        "username": "olevrra",
+        "rating": 2383
+      },
+      {
         "username": "impremove",
-        "rating": 2359
+        "rating": 2351
       },
       {
         "username": "super-ivo-97",
@@ -93,6 +89,10 @@
       {
         "username": "paulcooper1234",
         "rating": 2307
+      },
+      {
+        "username": "arnav880",
+        "rating": 2286
       }
     ],
     "rapid": [
@@ -105,16 +105,12 @@
         "rating": 2368
       },
       {
-        "username": "anonymous6481",
-        "rating": 2352
-      },
-      {
         "username": "puma_cs",
         "rating": 2313
       },
       {
         "username": "flick404",
-        "rating": 2244
+        "rating": 2261
       },
       {
         "username": "super-ivo-97",
@@ -135,6 +131,10 @@
       {
         "username": "mittens_blitz",
         "rating": 2040
+      },
+      {
+        "username": "paulcooper1234",
+        "rating": 2017
       }
     ]
   },
