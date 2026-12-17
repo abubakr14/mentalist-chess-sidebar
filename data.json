@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-16T15:35:24.482675+00:00",
+  "updated_at": "2026-12-17T03:33:48.904216+00:00",
   "statistics": {
-    "total_members": 206,
-    "active_members": 203,
+    "total_members": 226,
+    "active_members": 223,
     "new_members": null,
     "club_matches": 4
   },
@@ -34,7 +34,7 @@
       },
       {
         "username": "puma_cs",
-        "rating": 2420
+        "rating": 2452
       },
       {
         "username": "super-ivo-97",
@@ -60,15 +60,15 @@
       },
       {
         "username": "weshallwin",
-        "rating": 2633
+        "rating": 2635
       },
       {
         "username": "phantomrevenant",
         "rating": 2551
       },
       {
-        "username": "super-ivo-97",
-        "rating": 2412
+        "username": "olevrra",
+        "rating": 2420
       },
       {
         "username": "korean-tempo",
@@ -83,12 +83,12 @@
         "rating": 2401
       },
       {
-        "username": "olevrra",
-        "rating": 2400
-      },
-      {
         "username": "impremove",
         "rating": 2359
+      },
+      {
+        "username": "super-ivo-97",
+        "rating": 2351
       },
       {
         "username": "paulcooper1234",
@@ -114,7 +114,7 @@
       },
       {
         "username": "flick404",
-        "rating": 2272
+        "rating": 2244
       },
       {
         "username": "super-ivo-97",
@@ -141,7 +141,7 @@
   "titled_players": [
     {
       "username": "weshallwin",
-      "rating": 2633
+      "rating": 2635
     }
   ],
   "activity_chart": [],
