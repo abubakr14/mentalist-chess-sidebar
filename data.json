@@ -3,10 +3,10 @@
     "name": "MENTALIST",
     "url": "https://www.chess.com/club/mentalist"
   },
-  "updated_at": "2026-12-20T03:32:38.229754+00:00",
+  "updated_at": "2026-12-20T15:34:39.261472+00:00",
   "statistics": {
-    "total_members": 300,
-    "active_members": 278,
+    "total_members": 303,
+    "active_members": 280,
     "new_members": null,
     "club_matches": 4
   },
@@ -56,19 +56,27 @@
     "bullet": [
       {
         "username": "weshallwin",
-        "rating": 2622
+        "rating": 2585
       },
       {
         "username": "phantomrevenant",
         "rating": 2551
       },
       {
+        "username": "impremove",
+        "rating": 2455
+      },
+      {
+        "username": "olevrra",
+        "rating": 2432
+      },
+      {
         "username": "korean-tempo",
         "rating": 2421
       },
       {
-        "username": "olevrra",
-        "rating": 2408
+        "username": "abubakrsaydakhmedov",
+        "rating": 2404
       },
       {
         "username": "puma_cs",
@@ -76,23 +84,15 @@
       },
       {
         "username": "lys_gracieux",
-        "rating": 2394
+        "rating": 2397
       },
       {
-        "username": "impremove",
-        "rating": 2361
-      },
-      {
-        "username": "abubakrsaydakhmedov",
-        "rating": 2360
+        "username": "arnav880",
+        "rating": 2314
       },
       {
         "username": "super-ivo-97",
         "rating": 2302
-      },
-      {
-        "username": "paulcooper1234",
-        "rating": 2295
       }
     ],
     "rapid": [
@@ -110,19 +110,23 @@
       },
       {
         "username": "flick404",
-        "rating": 2270
+        "rating": 2278
       },
       {
         "username": "super-ivo-97",
         "rating": 2221
       },
       {
-        "username": "taiwaneseturtlerepublic",
-        "rating": 2133
-      },
-      {
         "username": "phantomrevenant",
         "rating": 2129
+      },
+      {
+        "username": "taiwaneseturtlerepublic",
+        "rating": 2110
+      },
+      {
+        "username": "lys_gracieux",
+        "rating": 2054
       },
       {
         "username": "saydakh23",
@@ -131,17 +135,13 @@
       {
         "username": "mittens_blitz",
         "rating": 2040
-      },
-      {
-        "username": "lys_gracieux",
-        "rating": 2026
       }
     ]
   },
   "titled_players": [
     {
       "username": "weshallwin",
-      "rating": 2622
+      "rating": 2606
     }
   ],
   "activity_chart": [],
